@@ -13,19 +13,8 @@ My short answer is a human communicator does something much deeper than interpre
 
 ## What I bring
 
-(Still edit) Alongside my coursework, I have spent two years as a writer and content coordinator for
-a regional nonprofit focused on housing equity, and I interned for a summer with a
-mid-size marketing agency where I watched a content team adopt AI drafting tools and
-spend more time editing for tone than they had previously spent writing. Both
-experiences show up directly in this portfolio: as course projects that used them as
-real case studies, and as the practical experience that keeps my theoretical arguments
-honest.
+In addition to my coursework, I have spent six semester as a sport club supervisor here on campus for Virginia Tech Recreational Sports, and on my fraternity's executive board. Both experiences are referenced in more detail in this portfolio as it showcases my skills in customer service, leadership, multitasking, staying organized, hard working, and driven to succeed. 
 
 ## This portfolio
 
-(Still edit) The work below is organized chronologically by academic year, from my first public
-speaking course as a freshman to the AI analysis memos and presentation I produced this
-fall in CMST 4714. None of it is a polished final product — each piece is a document of
-thinking in progress at a particular point in my education, and read together they are
-meant to show development, not just a final semester's output. The revision history of
-this repository shows how the CMST 4714 pieces specifically developed.
+In the portfolio section of my website everything is organized chronologically by academic year, from my communication course as a freshman to senior communication seminar. I want each piece of work I have taken the time and effort to craft over the past few years to be recognized and a sign of my educational progress throughout my years at Virginia Tech. Keep in mind that I started my college career as a Sports Media and Analytics major and then converted to Communication.
