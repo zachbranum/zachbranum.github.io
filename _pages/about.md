@@ -17,4 +17,4 @@ In addition to my coursework, I have spent six semester as a sport club supervis
 
 ## This portfolio
 
-In the portfolio section of my website everything is organized chronologically by academic year, from my communication course as a freshman to senior communication seminar. I want each piece of work I have taken the time and effort to craft over the past few years to be recognized and a sign of my educational progress throughout my years at Virginia Tech. Keep in mind that I started my college career as a Sports Media and Analytics major and then converted to Communication.
+In the portfolio section of my website I will showcase some of my proudest works across my college career, from my communication course as a freshman to my senior communication seminar. I want each piece of work I have taken the time and effort to craft over the past few years to be recognized and a sign of my educational progress throughout my years at Virginia Tech. Keep in mind that I started my college career as a Sports Media and Analytics major and then converted to Communication.
