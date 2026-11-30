@@ -12,9 +12,7 @@ redirect_from:
 ## Education
 
 **Virginia Tech**, Blacksburg, VA
-B.A. in Communication, expected May 2027
-Concentration: Professional Communication and Finance
-Minor: Event Management
+B.A. in Communication, expected May 2027; Concentration: Professional Communication and Finance; Minor: Event Management
 
 ## Professional Experience
 
