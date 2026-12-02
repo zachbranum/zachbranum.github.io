@@ -7,17 +7,17 @@ term: "Fall 2026"
 date: 2026-10-15
 ---
 
-###Assignment: AI Communication Theory Primer Website
+**Assignment:** *AI Communication Theory Primer Website*
 
-###Submitted: October 15, 2026
+**Submitted:** *October 15, 2026*
 
 ---
 
-###TO: Communications Director
+**TO:** *Communications Director*
 
-###FROM: Zachary Branum
+**FROM:** *Zachary Branum*
 
-###DATE: October 15, 2026
+**DATE:** *October 15, 2026*
 
 https://zachbranum.github.io/zbprimer/ 
 
