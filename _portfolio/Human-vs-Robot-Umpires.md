@@ -4,7 +4,7 @@ excerpt: "This presentation was one of my first big communication projects first
 collection: portfolio
 course: "CMST 1015: Communication Skills"
 term: "Fall 2023"
-date: 2023-10
+date: 2023-10-1
 ---
 
 **Assignment:** Public Speaking Presentation and Speech
