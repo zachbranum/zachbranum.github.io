@@ -1,5 +1,5 @@
 ---
-title: "Primer website"
+title: "AI Communication Theory Primer Website"
 excerpt: "Communication Theory for Everyday AI Problems"
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
