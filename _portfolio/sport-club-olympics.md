@@ -9,7 +9,7 @@ date: 2025-5-4
 
 **Executed:** May 4th, 2025
 
-[Visit Example](https://docs.google.com/document/d/1IzsvK_uoVNt9HsqSLy846UkC1lQaC4hNys7OHQqDw8I/edit?usp=sharing) 
+[Sport Club Olympics Run of Show 2025](https://docs.google.com/document/d/1IzsvK_uoVNt9HsqSLy846UkC1lQaC4hNys7OHQqDw8I/edit?usp=sharing) 
 
 ## Summary
 
