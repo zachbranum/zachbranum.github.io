@@ -7,17 +7,17 @@ term: "Fall 2026"
 date: 2026-09-03
 ---
 
-###Assignment: AI Analysis Memo 1 — Landscape Analysis
+**Assignment:** *AI Analysis Memo 1 — Landscape Analysis*
 
-###Submitted: September 3, 2026
+**Submitted:** *September 3, 2026*
 
 ---
 
-###TO: Virginia Tech First Year Communication Student
+**TO:** *Virginia Tech First Year Communication Student*
 
-###FROM: Zachary Branum
+**FROM:** *Zachary Branum*
 
-###DATE: September 2, 2026
+**DATE:** *September 2, 2026*
 
 Hello first year communication student. I want to give you some insight on what the communication field is like in this day and age with AI being the latest technology everyone is using. A few years ago before AI was invented it was impossible to believe that we’d be having a conversation like this, but that's how it is with every new innovation in humanity, we have to adapt, learn, and use these new technologies in the best way that we can. 
 
