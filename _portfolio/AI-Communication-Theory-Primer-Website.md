@@ -19,7 +19,9 @@ date: 2026-10-15
 
 **DATE:** *October 15, 2026*
 
-https://zachbranum.github.io/zbprimer/ 
+My Communication Theory Primer Website: 
+
+https://zachbranum.github.io/zbprimer/
 
 ---
 
