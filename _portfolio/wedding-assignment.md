@@ -15,7 +15,7 @@ date: 2024-11-17
 
 Paper documenting the entire planning of the wedding:
 
-https://docs.google.com/document/d/1Ut7tAYocKDMSx6C9LX-OOcnVQ88RpajzNF2nau_fnN0/edit?usp=sharing 
+[Visit Example](https://docs.google.com/document/d/1Ut7tAYocKDMSx6C9LX-OOcnVQ88RpajzNF2nau_fnN0/edit?usp=sharing)  
 
 ---
 
