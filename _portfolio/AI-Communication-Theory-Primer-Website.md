@@ -17,11 +17,9 @@ date: 2026-10-15
 
 **FROM:** *Zachary Branum*
 
-**DATE:** *October 15, 2026*
+**DATE:** *October 15, 2026* 
 
-My Communication Theory Primer Website: 
-
-[Visit Example](https://zachbranum.github.io/zbprimer/)
+[My Communication Theory Primer Website](https://zachbranum.github.io/zbprimer/)
 
 ---
 
