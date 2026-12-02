@@ -3,8 +3,8 @@ title: "Human vs Robot Umpires in Baseball"
 excerpt: "This presentation was one of my first big communication projects first semester of my freshman year and the first time I had to prepare and practice a timed speech to present to the class."
 collection: portfolio
 course: "CMST 1015: Communication Skills"
-term: "Fall 2026"
-date: 2026-11-2
+term: "Fall 2023"
+date: 2026-10
 ---
 
 **Assignment:** Public Speaking Presentation and Speech
