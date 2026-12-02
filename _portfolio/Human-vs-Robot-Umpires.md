@@ -1,4 +1,4 @@
- ---
+---
 title: "Human vs Robot Umpires in Baseball"
 excerpt: "This presentation was one of my first big communication projects first semester of my freshman year and the first time I had to prepare and practice a timed speech to present to the class."
 collection: portfolio
