@@ -81,11 +81,21 @@ B.A. in Communication, expected May 2027; Concentration: Professional Communicat
 ## Coursework Represented in This Portfolio
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
+- HTM 3424: Event Management (Fall 2024)
+- CMST 1015: Communication Skills (Fall 2023)
 
 ## Additional Relevant Coursework
 
-- 
-
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
-<!-- ============================================================ -->
+- COMM 1004: First-Semester Experience COMM (Fall 2023)
+- COMM 1014: Introduction to Communication (Spring 2024)
+- COMM 1016: Communication Skills (Spring 2024)
+- COMM 2024: Media Writing (Spring 2025)
+- JMC 2034: Visual News Reporting (Spring 2025)
+- ACIS 2115: Principles of Accounting (Fall 2025)
+- CMST 3064: Persuasion (Spring 2026)
+- CMST 3214: Professional Communication (Spring 2026)
+- FIN	3104: Introduction to Finance (Spring 2026)
+- CMST 3124: Interpersonal Communication (Fall 2026)
+- FIN	3134: Financial Analytics (Fall 2026)
+- FIN	4144: Int Fin Mgt (Fall 2026)
+- HTM	4434: Event & Experience Workshop (Fall 2026)
