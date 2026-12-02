@@ -21,7 +21,7 @@ date: 2026-10-15
 
 My Communication Theory Primer Website: 
 
-https://zachbranum.github.io/zbprimer/
+[Visit Example](https://zachbranum.github.io/zbprimer/)
 
 ---
 
